@@ -1,7 +1,8 @@
 streamlit
+scikit-learn
 numpy
 pandas
-scikit-learn
+scipy
 joblib
 torch
 transformers
